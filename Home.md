@@ -20,7 +20,7 @@ user story : Home-page
 > Assumption : As a registered user
 1. when i  click on the post-job button it redirect to the login page
 2. if i was already a registered user i have my username and password so that i can login to the page 
-Assumption : As a guest user
+> Assumption : As a guest user
 3. if i was not  a registered user it will redirect me to signup page 
 
  user story  : SIGN -UP

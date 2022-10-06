@@ -9,7 +9,7 @@ Unknown user :
    1. login to the website is not mandatory for the persons whose is viewing or applying a job.
 
 user story : Home-page 
-Assumption : As a guest user
+> Assumption : As a guest user
 1. In the home page it has a option to view all the job when all option is selected   
 2. I can select a particular job by clicking part-time, full-time , freelance option .
 3. when i click the post job button it will redirect me  to login or signup page  

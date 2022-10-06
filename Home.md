@@ -1,8 +1,10 @@
-User Story 
+User Stories
 
-1. After entering the url it redirect to the homepage
+ After entering the url it redirect to the homepage
+
 LOGIN USER:
    1. The login is mandatory only for the user whose is posting a new job.
+
 Unknown user :
    1. login to the website is not mandatory for the persons whose is viewing or applying a job.
 
@@ -28,15 +30,15 @@ JOB-POSTING-PAGE
 3.   It consists of the company name, job-title , job-type , detail description about the job.
  
 JOB VIEWING PAGE 
- 1. when i need to view the full description about the job in need to click the view more in the home page near the job title.where
+ 1. when i need to view the full description about the job i need to click the view more in the home page near the job title.
  2. It will redirect me to the job viewing page where i can view the entire detail of the job
  3. when i am willing to apply for the job i need to click on the apply button it will redirect me to the apply page
- 4 .when i was not willing to apply for the i need to click home button it will redirect me to the home page
+ 4 .when i was not willing to apply for the job  i need to click home button it will redirect me to the home page
 
 APPLY -PAGE
 1. In the apply page i need to enter the certain details about myself.
 2. The details include first name, last name, email, phone number ,and i need to upload my resume .
-3. one the required data has been filled i need to click on the submit button
-4. After the submit is done it will display sucessfull message on the screen
+3. once the required data has been filled i need to click on the submit button
+4. After the submit is done it will display successful message on the screen
 
       
